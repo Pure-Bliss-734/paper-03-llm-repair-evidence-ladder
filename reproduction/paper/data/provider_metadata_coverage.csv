@@ -1,0 +1,4 @@
+stratum,total_rows,rows_mapped_to_provider_metadata,rows_with_provider_date,rows_with_trace_id,rows_with_call_or_request_id,rows_with_prompt_hash,rows_with_request_hash,rows_with_response_hash,rows_with_patch_hash,rows_with_verifier_output_hash,rows_with_result_row_hash
+deepseek_clean,960,803,803,803,803,960,803,803,235,235,960
+deepseek_extension,960,819,819,819,819,960,819,819,319,319,960
+glm_supplementary,480,383,383,0,383,480,414,383,153,153,480

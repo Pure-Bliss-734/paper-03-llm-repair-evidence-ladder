@@ -1,0 +1,6 @@
+{"decision":"excluded","evidence_sha256":"0926040b0ebe12322a8bdef057a9150da3b046c7e2762cd6ca1f86241aa179a2","rank":"3","reason":"gold_oracle_sanity_failure","task_id":"ruf-0.12.0-roadmap"}
+{"decision":"excluded","evidence_sha256":"d3ad3c78bf290a1ceb4ffe47b558f11ea7ef100759f7e6f4e5499bcfca951623","rank":"6","reason":"gold_oracle_sanity_failure","task_id":"pyg-2.0.0-roadmap"}
+{"decision":"excluded","evidence_sha256":"3e8f7dc9cf0c41ffc954d44fed1ef8d6813622e1949541575f666b0c3b4db023","rank":"11","reason":"gold_oracle_sanity_failure","task_id":"plr-1.30.0-roadmap"}
+{"decision":"excluded","evidence_sha256":"7095dd1ba6776b192eb1b2d62cc48133667c2d01e0fcc2fada20e3d1b96f71a1","rank":"17","reason":"gold_oracle_sanity_failure","task_id":"plr-1.36.0-roadmap"}
+{"decision":"excluded","evidence_sha256":"d5d277292bf395dc7f587e33ccc0e13cac7a4c14e916f362db06471f1d281252","rank":"18","reason":"gold_oracle_sanity_failure","task_id":"plr-1.31.0-roadmap"}
+{"decision":"excluded","evidence_sha256":"e46bdf9f08cbdc2be56afec6c73adfe533955081f38f8d95218d6e8731de5b19","rank":"35","reason":"gold_oracle_sanity_failure","task_id":"plr-1.39.0-roadmap"}

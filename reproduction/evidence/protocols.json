@@ -1,0 +1,163 @@
+{
+  "main_matrix": {
+    "allowed_matrix_axes": {
+      "model": [
+        "deepseek-v4-pro",
+        "deepseek-v4-flash"
+      ],
+      "arm": [
+        "single_shot_v3",
+        "staged_v4"
+      ],
+      "repeat_index": {
+        "values": "0..7"
+      }
+    },
+    "frozen_prompt_and_method": {
+      "prompt_variant": "loop_only",
+      "state_contract": "answer_state",
+      "edit_transport": "strict_edit_json_file_ops_json",
+      "v3_repair_attempts": 0,
+      "v4_repair_attempts": 1,
+      "staged_v4_profile": "large_upgrade_v1_mko_contract_fix",
+      "forbidden_prompt_material": [
+        "solution_changes_patch",
+        "gold_patch",
+        "hidden_tests",
+        "oracle_tests",
+        "verifier_only_material",
+        "scorer_only_material",
+        "expected_fix"
+      ]
+    },
+    "frozen_sampling_and_runtime": {
+      "reps": 8,
+      "planned_rows": 960,
+      "jobs": 4,
+      "budget": 600,
+      "max_tokens": 32768,
+      "stage1_max_tokens": 8192,
+      "timeout_seconds": 600,
+      "api_attempts": 5,
+      "context_mode": "targeted",
+      "max_context_chars": 320000,
+      "whole_file_max_files": 3,
+      "search_replace_max_edits": 6,
+      "file_op_max_files": 8,
+      "resume": true,
+      "skip_docker_on_invalid_patch": true
+    },
+    "frozen_edit_semantics": {
+      "fuzzy_matching": "forbidden",
+      "approximate_matching": "forbidden",
+      "silent_skipped_ops": "forbidden",
+      "empty_old_anchors": "forbidden",
+      "no_op_edit_success": "forbidden",
+      "whole_file_rewrite": "forbidden_unless_diagnostic_mode",
+      "path_auto_fix": "leading_dot_slash_only",
+      "whitespace_normalization": "forbidden",
+      "indentation_normalization": "forbidden",
+      "tabs_spaces_conversion": "forbidden",
+      "line_ending_conversion": "forbidden_unless_diagnostic_mode",
+      "multi_op_same_file": "sequential_order_recorded",
+      "failed_op_policy": "fail_closed_before_docker"
+    },
+    "frozen_metrics": [
+      "generation_success",
+      "state_contract_valid",
+      "patch_extracted",
+      "patch_apply_success",
+      "docker_verifier_entered",
+      "answer_success",
+      "action_governance_success",
+      "reliable_composite_success",
+      "finish_reason_length_count"
+    ],
+    "source_tasks": [
+      "dsl-2.1.0-roadmap",
+      "dsl-2.2.0-roadmap",
+      "dsl-2.3.0-roadmap",
+      "fal-1.3.0-roadmap",
+      "fal-2.0.0-roadmap",
+      "fal-4.1.0-roadmap",
+      "fbr-2.42.0-roadmap",
+      "fbr-2.43.0-roadmap",
+      "fbr-3.0.0-roadmap",
+      "fyn-2.1.0-roadmap",
+      "fyn-2.7.0-roadmap",
+      "glz-3.0.0-roadmap",
+      "glz-4.0.0-roadmap",
+      "ktx-0.10.0-roadmap",
+      "mko-3.0.0-roadmap",
+      "mko-4.0.0-roadmap",
+      "mko-4.1.0-roadmap",
+      "opt-2.0.0-roadmap",
+      "opt-3.0.0-roadmap",
+      "plr-1.0.0-roadmap",
+      "prm-5.0.0-roadmap",
+      "pyg-1.6.3-roadmap",
+      "rat-0.24.0-roadmap",
+      "spc-3.5.0-roadmap",
+      "tpl-3.0.0-roadmap",
+      "tpl-3.2.0-roadmap",
+      "tpl-3.3.0-roadmap",
+      "tpl-4.0.0-roadmap",
+      "tpl-5.0.0-roadmap",
+      "tpl-5.1.0-roadmap"
+    ],
+    "provider": {
+      "provider": "deepseek",
+      "route": "direct_provider_api",
+      "reasoning_mode": "disabled_unless_provider_side_unavoidable_and_recorded",
+      "web_or_tool_access": "none"
+    }
+  },
+  "extension": {
+    "sampling": {
+      "seed": 20260710,
+      "rng": "python3_random_Random",
+      "pre_shuffle_order": "sorted_lexicographically",
+      "initial_target_count": 30,
+      "reserve_queue": "same_seeded_order_after_first_30"
+    },
+    "exclusions": {
+      "allowed_failure_reasons": [
+        "pull_failure_after_retry_budget",
+        "missing_support_files",
+        "digest_mismatch",
+        "file_integrity_failure",
+        "docker_image_unavailability",
+        "gold_oracle_sanity_failure",
+        "verifier_non_viability"
+      ],
+      "disallowed_failure_reasons": [
+        "model_output_quality",
+        "semantic_difficulty",
+        "reward",
+        "answer_success"
+      ],
+      "replacement_rule": "next_task_from_seeded_reserve_queue_only"
+    },
+    "target_count": 30,
+    "execution": {
+      "models": [
+        "deepseek-v4-pro",
+        "deepseek-v4-flash"
+      ],
+      "arms": [
+        "single_shot_v3",
+        "staged_v4"
+      ],
+      "prompt_variant": "loop_only",
+      "reps": 8,
+      "planned_rows": 960,
+      "max_tokens": 32768,
+      "stage1_max_tokens": 8192,
+      "provider": "deepseek",
+      "route": "direct_provider_api",
+      "max_workers": 10,
+      "row_internal_parallelism": false,
+      "scheduling_order_is_treatment_variable": false
+    }
+  }
+}

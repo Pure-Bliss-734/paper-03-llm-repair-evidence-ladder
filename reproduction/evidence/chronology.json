@@ -1,0 +1,44 @@
+[
+  {
+    "event_category": "retained_snapshot",
+    "artifact_sha256": "4176569314ab5309b0b8452d34bc14c88c369ca9299343ddb7e7df424449c0b4",
+    "timestamp_trust_class": "local retained metadata",
+    "utc_day": "2026-07-05"
+  },
+  {
+    "event_category": "retained_snapshot",
+    "artifact_sha256": "39f255f2d21101e2fe2cf92870b3f0c2d514e6071bcc1cc00fbd7ea5d9c64def",
+    "timestamp_trust_class": "local retained metadata",
+    "utc_day": "2026-07-05"
+  },
+  {
+    "event_category": "E5_VCR_postrun_summary",
+    "artifact_sha256": "18d5b80eed7bb7dad61c70211d202d9ea88ef544c294fc3e3de4e737cc3f8b60",
+    "timestamp_trust_class": "project E5/VCR summary",
+    "utc_day": "2026-07-07"
+  },
+  {
+    "event_category": "E5_VCR_postrun_summary",
+    "artifact_sha256": "878b05809c39054c0a50782dcb3f894f5b1d6eeb525e9fd69e1dea3cba0747e3",
+    "timestamp_trust_class": "project E5/VCR summary",
+    "utc_day": "2026-07-09"
+  },
+  {
+    "event_category": "E5_VCR_postrun_summary",
+    "artifact_sha256": "163e30dcf5939c87af6a16f66331b6655e545d9de752e52bc8314804f2e17ee6",
+    "timestamp_trust_class": "project E5/VCR summary",
+    "utc_day": "2026-07-10"
+  },
+  {
+    "event_category": "git_commit",
+    "artifact_sha256": "UNAVAILABLE",
+    "timestamp_trust_class": "local Git metadata",
+    "utc_day": "2026-07-10"
+  },
+  {
+    "event_category": "git_commit",
+    "artifact_sha256": "UNAVAILABLE",
+    "timestamp_trust_class": "local Git metadata",
+    "utc_day": "2026-07-10"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "instruction_sha256": "14cdd0c18e784739bad2ada5da2ce97cae02eccbab2262247b04624b6573dafb",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d548bb26eee0834237e749540368a9cbbd19174fd59b0b119f1daaecb912057d.txt",
+        "upstream_name": "LICENSE-APACHE"
+      },
+      {
+        "file": "third_party/task_notices/05f6aab1f9adf1e248e11a2734f9554d1220fa18f31773eb60e61cc7a283d99a.txt",
+        "upstream_name": "LICENSE-MIT"
+      }
+    ],
+    "task_id": "dsl-2.1.0-roadmap",
+    "task_spec_sha256": "372d54c8d0ffdb8205d2c91b81f6c7488c1104aa0bc3cbfa23ba753899ed6c86"
+  },
+  {
+    "instruction_sha256": "5e398f9784c59f05e2b4a63b4a59932512c905b82ab8cdb2c899673f361d0b0e",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d548bb26eee0834237e749540368a9cbbd19174fd59b0b119f1daaecb912057d.txt",
+        "upstream_name": "LICENSE-APACHE"
+      },
+      {
+        "file": "third_party/task_notices/05f6aab1f9adf1e248e11a2734f9554d1220fa18f31773eb60e61cc7a283d99a.txt",
+        "upstream_name": "LICENSE-MIT"
+      }
+    ],
+    "task_id": "dsl-2.2.0-roadmap",
+    "task_spec_sha256": "29435fe5ef220dbdcebaec9d169b0d8656c2bb13f5b919a24a42b11859b0cfff"
+  },
+  {
+    "instruction_sha256": "71b99fff191e460ba57595379082db6e8f66476be65c58610221965ee0f7f157",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d548bb26eee0834237e749540368a9cbbd19174fd59b0b119f1daaecb912057d.txt",
+        "upstream_name": "LICENSE-APACHE"
+      },
+      {
+        "file": "third_party/task_notices/05f6aab1f9adf1e248e11a2734f9554d1220fa18f31773eb60e61cc7a283d99a.txt",
+        "upstream_name": "LICENSE-MIT"
+      }
+    ],
+    "task_id": "dsl-2.3.0-roadmap",
+    "task_spec_sha256": "c008f6357b02771ecc505fe3fb3482b8394d893887d0f99dd6224b032ec8f329"
+  },
+  {
+    "instruction_sha256": "cce3f4aee9937b1aee8cea03f948aab2904828a7f5d4de0887c2712a03816b2b",
+    "notices": [
+      {
+        "file": "third_party/task_notices/17ffea94fcbc62c969578ee0e7280e66f9766f443b07286ac91bb05a8a26a638.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/dd7eeea47be1ffbf127a2d335e2610f9454b0c21fae741c9f2488a04471f0f71.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fal-1.3.0-roadmap",
+    "task_spec_sha256": "b77f423d3fa88418061a58729d9aebc3b22968c05eea65261d4321b8887e1780"
+  },
+  {
+    "instruction_sha256": "472a40e8a78836495a2ed0b4d4b0cf9083c4210b0db639094e6c00b61ce8b3a0",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d1b9f264a84bd9db699178fda5b227987bda39e70543254cdf88b03eeecec470.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/e9e7f1a7ba764f042e56afce6f3563c2be9c4fffbb1404b20f8050ae051f577c.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fal-2.0.0-roadmap",
+    "task_spec_sha256": "f079ab63422a0293c4e0e77e84bfcbb6f7319742a46f2a6779fd1a1f142d4fdb"
+  },
+  {
+    "instruction_sha256": "010bc92f9133e9df5bf0681cb2dcf83687f410f9f887fbf97e74682bb9459fef",
+    "notices": [
+      {
+        "file": "third_party/task_notices/99e343e9f08303fb00e69284694a2de65d8f9c0d105720f2b0e87f4fdac42435.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fal-4.1.0-roadmap",
+    "task_spec_sha256": "a93fe381f1313d9d8de2b40393de84aa675121bfff8490a7da905efb2e068516"
+  },
+  {
+    "instruction_sha256": "fa31842a02e96fbdfd9623e7d32fcfd4904194837a08c373c7d4239081bf60fe",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5c0e1bfb8a314043331e093c78154cc7870e276ffb64ac6ace6ee0087162b1e4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fbr-2.27.0-roadmap",
+    "task_spec_sha256": "607c251e27270862f2cef522f083bd15ce7276fc784c4b22b82d8aafb715cb69"
+  },
+  {
+    "instruction_sha256": "24fef9fe3ead635ceb9724a1eb7fa9d3c71f935f6974e1c26ffa69950e4994a9",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5c0e1bfb8a314043331e093c78154cc7870e276ffb64ac6ace6ee0087162b1e4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fbr-2.42.0-roadmap",
+    "task_spec_sha256": "8cd9ba5cde60bfba45fd7623d7dd32a4fb032686f0a46f224e1edc56132dce01"
+  },
+  {
+    "instruction_sha256": "ec9d43753985d9db771991c4aa2afe7749b5314f8b7c8f01e9ab76bca2c0584b",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d8a8f04a8acebb690577d78c4a5f92132c291d08cddea4aabb6beb97ba01f732.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fbr-2.43.0-roadmap",
+    "task_spec_sha256": "a30696582601ec3b1ac3f1190d46883578191b76b9346359aa73c8d1cf61bed6"
+  },
+  {
+    "instruction_sha256": "a2a2ee409d2e98af9b6a8b9605589afacaa7c9e43aa05b313975810d1c105058",
+    "notices": [
+      {
+        "file": "third_party/task_notices/d8a8f04a8acebb690577d78c4a5f92132c291d08cddea4aabb6beb97ba01f732.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fbr-3.0.0-roadmap",
+    "task_spec_sha256": "a24d77760ab23d2b0251876e8fc73b5037a8436744d514fc5a4dc67b89d52975"
+  },
+  {
+    "instruction_sha256": "2742fdf558fa30e8b14ddda87f321f44d2df5f353713af3bd5b2a1385130fecc",
+    "notices": [
+      {
+        "file": "third_party/task_notices/3979ac1b6d26804372681db5c5a0353ee1b8b3343e431b6deb78ff6c5e57d3b2.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/68a1eafb90581708e62e1d269e7f6e92e6b0b5cdae93f45ede832d42912c7014.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fyn-2.1.0-roadmap",
+    "task_spec_sha256": "80fdc876b32c4cd17e37742f2e2f12b75dc1385dbfb7e2c592d68640e4037ee4"
+  },
+  {
+    "instruction_sha256": "db2ea97073f56ac92143657834d74295bb976ca914067676f40dee3b63e9a0d3",
+    "notices": [
+      {
+        "file": "third_party/task_notices/12544cb56f9ccd67df11c82962005fae54817b91317044464064631b15f41ed4.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/68a1eafb90581708e62e1d269e7f6e92e6b0b5cdae93f45ede832d42912c7014.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fyn-2.5.0-roadmap",
+    "task_spec_sha256": "984bf521fd0057f811143736b084695cc2cae00aa9b381f079e2c69e65cad881"
+  },
+  {
+    "instruction_sha256": "ce1451ffc3494b8a8ba1704140039ec34fe01bb870cfd7e4eed5ddbffe4fa14f",
+    "notices": [
+      {
+        "file": "third_party/task_notices/ad82750a1ddf34f69fb8be83ecb28f0b82a48c56d97a680b1adce8146b52dde4.txt",
+        "upstream_name": "AUTHORS"
+      },
+      {
+        "file": "third_party/task_notices/68a1eafb90581708e62e1d269e7f6e92e6b0b5cdae93f45ede832d42912c7014.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "fyn-2.7.0-roadmap",
+    "task_spec_sha256": "79542690dfba70169fcdc3c0a67c77b351e3a9dc546174ff4314fcdbbc8d3c28"
+  },
+  {
+    "instruction_sha256": "0bfdab4a688b7078efd8da5633fe4042f4d40664c7dc1c7daa9ac1d346c47806",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-3.0.0-roadmap",
+    "task_spec_sha256": "d22de3d86c0c53db1348eb91650c843a1d9c65f7d25deb5c316587e0c1798f3e"
+  },
+  {
+    "instruction_sha256": "419869fe0bca7a6cd240c629402913490af681426139b5ccf85569ebb92b9988",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-4.0.0-roadmap",
+    "task_spec_sha256": "4af2e77db597afc18955cf643c5ff5b513743485c4067a2b7068ec332f196389"
+  },
+  {
+    "instruction_sha256": "de7aedcdd02b484b97cfe78bcc1818a44acfacf17cfda5e6b9c1f0cdb6f8acdf",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-5.6.0-roadmap",
+    "task_spec_sha256": "9a8f5f40cee93504e2be5824d880d7e42bca6902ac46d52c8c68c72ba4dc2981"
+  },
+  {
+    "instruction_sha256": "21cccc41c5ef975ec0be9002d9391c8852f85802b46877f0e4186c67c1849a65",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-6.1.0-roadmap",
+    "task_spec_sha256": "d50ae000591c6b81fd0e8548995952fba423cc5e6cdf2430bdddb233ef0be974"
+  },
+  {
+    "instruction_sha256": "fbfa8835516d438eb247015e6d591763d0355b32073d6b5896300be1a4afb8cd",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-6.2.0-roadmap",
+    "task_spec_sha256": "03a962df2069059399355d38242c6faa23892960a00e91a49abe3f147cec5b48"
+  },
+  {
+    "instruction_sha256": "27222e6424d57c9d1df11aef3911f8961af6b50685b152c398881f7320b6f41f",
+    "notices": [
+      {
+        "file": "third_party/task_notices/5d49e66411a0807a7c8d6b911b9a26b59e940c71aebe561a3ad8b0b80ac4b7b6.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "glz-7.0.1-roadmap",
+    "task_spec_sha256": "9ddaccf986aa3cca94a2158aa3c1eb976c95eecd8aa131aaf080bde5f84ceb97"
+  },
+  {
+    "instruction_sha256": "516b5dff5207be59a1ad569b2f16ad4f942091ee0c8c1ab1f807511869ffd83b",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.10.0-roadmap",
+    "task_spec_sha256": "a7559d84b56b864ddb48f699136ca2fab068c49de284bfca832b06661a4c7bf8"
+  },
+  {
+    "instruction_sha256": "398dfd0f6bdefe5d44d4824198ed744f51fdd874f21ed6ee49405d47c37c3fd3",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.12.0-roadmap",
+    "task_spec_sha256": "bbe19897587b78f57bb2429b467cb047f32d3c4216643fb778e64540c9ba876b"
+  },
+  {
+    "instruction_sha256": "a8a46e2db3c9892fc41dc6562c61b6928bbadaaa197b5b073edd93d86b2b3f74",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.13.0-roadmap",
+    "task_spec_sha256": "cd08b0c7d55b3059dba27c9970240e856aeb0a7ae301673675e3cc37d3f82a54"
+  },
+  {
+    "instruction_sha256": "0a2a0697ec91ff179046fbc2c9ac2a4beb712cab890adbaac55c6e6b6e4380de",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.15.1-roadmap",
+    "task_spec_sha256": "77d7a29e63ceda145e7e8b3e74c3f4a913a40675625386497852d5be337b4c19"
+  },
+  {
+    "instruction_sha256": "69d5f4a2b46200c0deb1220e6ae56cca13936fe86614c6040f23498a0367f183",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.6.0-roadmap",
+    "task_spec_sha256": "10fb128cc95744f8f3e241f7f233767467df28e65ad08fc3a0f3cf520de23c67"
+  },
+  {
+    "instruction_sha256": "ef2713d461303f67bbd9a92032a2375e8e92ba9c519aee723b6fdbb0ff73beae",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/28fe9552c1e57364570fbb740c1844eee22edeabc4b98ca916aada6ff8bb71d7.txt",
+        "upstream_name": "NOTICE"
+      }
+    ],
+    "task_id": "ktx-0.9.0-roadmap",
+    "task_spec_sha256": "011d31c5a4a1dce70d16c8dc2c558b48ba3c49d7a855de2e537bbfd01e255043"
+  },
+  {
+    "instruction_sha256": "9aaf91432d362b1be4ab262cd32a3f0b156e69d12c07de9eb28c2b55b3ab08bd",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-3.0.0-roadmap",
+    "task_spec_sha256": "7ee4cd54128ab1610d82a7d3da7b8b3066fe90e76b068a23757d8bea8f850007"
+  },
+  {
+    "instruction_sha256": "33e513778d68ea614d2f158c262ba7fa61cdf917e1ce21f573a3c0ede4511581",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-4.0.0-roadmap",
+    "task_spec_sha256": "602f0d268b7b2ce611633a835e2cb9baab3419588425ad7e274f3f5191cdbc0a"
+  },
+  {
+    "instruction_sha256": "fd83be1d59ed4b04e4357317b065433b82bc1a4f3228a014a4039ce7cddbfe51",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-4.1.0-roadmap",
+    "task_spec_sha256": "de9fc03e43d3f65a207a3907c7abf95e07cf261aba67347d06d3ac2de8e2d7fa"
+  },
+  {
+    "instruction_sha256": "3cf7d22a3f170a81494a94b59c38ee92c8dc66f2ad6bc0d3cef027820d2a7eee",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-5.0.0-roadmap",
+    "task_spec_sha256": "44387f996fba5667d77d4dcc8b4098a4b42725769496b4f2c3a54eda6e18638d"
+  },
+  {
+    "instruction_sha256": "37c2b753b3b91ae50005a28a6f9bbf3b1ff7759c796cb89e335e781c464ad3ea",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-6.5.0-roadmap",
+    "task_spec_sha256": "83efde646af9618cef95d04dbf6f4ed27c8c0c6d9f7dbfa2ba93ade461a74279"
+  },
+  {
+    "instruction_sha256": "67ef17fccb86a393bb3cbb9aeec7faa7731545a95d6bd1ffab9fb1d408438e73",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c14ff5e5851d30b20fa7af2ba478af713587917ad1c1c92edde1fa84a82fd532.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "mko-7.0.0-roadmap",
+    "task_spec_sha256": "2e99c8ef876d92e98ea56862d1a59ca60b6c7775d8b72eb63c625ab9c55650c9"
+  },
+  {
+    "instruction_sha256": "5f9522b911e2a0f8394dcf07f6e9421bb7dec261367853e2ed51e6b965413a56",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c3df8e8523cf46be4b366ee7dd11578454b10ea5ec5159e57df849513aafe059.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "opt-2.0.0-roadmap",
+    "task_spec_sha256": "39319b41aa8eafa2c0c2f4c971910b424d2bec11cbcd54399a8326997579c08e"
+  },
+  {
+    "instruction_sha256": "59a316e673e16b0e07a15985c062d0b78611e6f931d71da115011eab4100507b",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c3df8e8523cf46be4b366ee7dd11578454b10ea5ec5159e57df849513aafe059.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "opt-3.0.0-roadmap",
+    "task_spec_sha256": "02a015b46425382cae2225eb23aed59b5c6d7101d288911852359f62744052ee"
+  },
+  {
+    "instruction_sha256": "43fea157cf2823b3f8e7dfad6b361d650eba89e0911e55e5d24d1e955cb6da16",
+    "notices": [
+      {
+        "file": "third_party/task_notices/fa330973fbb4fb201052dcf7fa1a48d49bd6e4805785256777c77a4f1ba09a27.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "opt-4.0.0-roadmap",
+    "task_spec_sha256": "8b096f36a67ca1f6015b1b747be5c60d06a59145ddb40b90b092c4b7fa8b7083"
+  },
+  {
+    "instruction_sha256": "510f2553ae25ea4181da5df0b009bcee3ac07bcb22f117df7e63a2cf23a01a86",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c3df8e8523cf46be4b366ee7dd11578454b10ea5ec5159e57df849513aafe059.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/dbff6df3cb59b7fb11de7e234630e139318ee8cada55e2f14a24d184c48954a8.txt",
+        "upstream_name": "LICENSE_THIRD_PARTY"
+      }
+    ],
+    "task_id": "opt-4.4.0-roadmap",
+    "task_spec_sha256": "1f8dfa0a104e5f8304723fc89332ecd7f5706f4de508a868612e256daa1bf789"
+  },
+  {
+    "instruction_sha256": "e69fd82205a35b760249cf736b3885c6b667abb5b64dee63df59664c5a8ecd86",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c3df8e8523cf46be4b366ee7dd11578454b10ea5ec5159e57df849513aafe059.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/dbff6df3cb59b7fb11de7e234630e139318ee8cada55e2f14a24d184c48954a8.txt",
+        "upstream_name": "LICENSE_THIRD_PARTY"
+      }
+    ],
+    "task_id": "opt-4.5.0-roadmap",
+    "task_spec_sha256": "969b1c816cba6c81fafd1f0c0b97ef9fc3ce2fcb52cd1e86590f33630d9f371c"
+  },
+  {
+    "instruction_sha256": "b31405853fd752b9512d0709f88f8cb065ab4ff000af32bb30e210177da2587a",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c3df8e8523cf46be4b366ee7dd11578454b10ea5ec5159e57df849513aafe059.txt",
+        "upstream_name": "LICENSE"
+      },
+      {
+        "file": "third_party/task_notices/dbff6df3cb59b7fb11de7e234630e139318ee8cada55e2f14a24d184c48954a8.txt",
+        "upstream_name": "LICENSE_THIRD_PARTY"
+      }
+    ],
+    "task_id": "opt-4.6.0-roadmap",
+    "task_spec_sha256": "8b285c539644b81f827d1e6db319373092e50074112c7014e151629722c6af62"
+  },
+  {
+    "instruction_sha256": "3390c4b13baf38e822c91522ecf3dd86ca724bb60b8876918f8f1fcdfa66e35d",
+    "notices": [
+      {
+        "file": "third_party/task_notices/8dc96ad1d6b79f3005a1c6efa4a1303da32743fe5e6826a9cb4ec3baec0ef2e4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "plr-1.0.0-roadmap",
+    "task_spec_sha256": "7247338a73f5c8526ef313bc1f2d964088178902f145d3f457deb298e83781f6"
+  },
+  {
+    "instruction_sha256": "79cb37de05689e270b9a03c10c0967ecd67197ac3d2d29788833909d3c0c3869",
+    "notices": [
+      {
+        "file": "third_party/task_notices/8dc96ad1d6b79f3005a1c6efa4a1303da32743fe5e6826a9cb4ec3baec0ef2e4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "plr-1.10.0-roadmap",
+    "task_spec_sha256": "351493a8519682f5135567a17cd401effdcbda42f4b1790102bc409cbf76b530"
+  },
+  {
+    "instruction_sha256": "cc596202a40b180890b092385138dc6e629b9acc5be64568f061310f1196a568",
+    "notices": [
+      {
+        "file": "third_party/task_notices/8dc96ad1d6b79f3005a1c6efa4a1303da32743fe5e6826a9cb4ec3baec0ef2e4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "plr-1.22.0-roadmap",
+    "task_spec_sha256": "ebf47b976290c690fbf47c5c1a76bb8f959d0f1217edafb2ce8661c6c716eb56"
+  },
+  {
+    "instruction_sha256": "3db285f2baf926068e477cad36be41b23440cbd258c48d0452d895aced185b43",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "prm-5.0.0-roadmap",
+    "task_spec_sha256": "3c110db1c8a973d2e21ab82e10ca54e7591b05dfd054b687e32462814bbd31ed"
+  },
+  {
+    "instruction_sha256": "0630c1a300e57372b724ce6b0cc3f72939d0d77c36af7ddfb39ae14856e6b0d3",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "prm-5.15.0-roadmap",
+    "task_spec_sha256": "5462d5acc1ef51ff16fb2c7458fa8697d7cc29c6d4a8146380fb6f00074eb117"
+  },
+  {
+    "instruction_sha256": "dcceaf63a2e5f838aea79751574e52e58f00a7af6affbf9d96ecb600789dc024",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "prm-6.16.0-roadmap",
+    "task_spec_sha256": "8c622c2e8ea2cb373dddc4369d2ebcc6d31d03204afe20ff5757c57d87fbedbc"
+  },
+  {
+    "instruction_sha256": "6a1d4b67c7a769c952abba76e91a0d6f3a549cf88310be227c7e7aa30c65ea8a",
+    "notices": [
+      {
+        "file": "third_party/task_notices/7cbd1d9075b9cb3daa771f52d10e1a6b9c4577851f055d002449932fee4d7486.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "pyg-1.6.3-roadmap",
+    "task_spec_sha256": "beaee4ac4ebfcd56f6734a12e002a7eeda457d41b03848997a75b25570326d91"
+  },
+  {
+    "instruction_sha256": "4f963c5ad8a475032526585225e112acc68e695df3f4ab6282ce92354acbd4bf",
+    "notices": [
+      {
+        "file": "third_party/task_notices/40a12f3a43b9f04a2355fcecef90cacb3f91c5c9897793ba0dd9c29404053249.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "pyg-2.2.0-roadmap",
+    "task_spec_sha256": "d53db4a30ab5be2e1b25fcaec4b2992c381923e2789fb6c15c2ca7ee8a2487d2"
+  },
+  {
+    "instruction_sha256": "1ee3d31935cbe62d53ca4a1606c62c010724b2487a5f2c07bd4223a348bab770",
+    "notices": [
+      {
+        "file": "third_party/task_notices/89cfb6edc309735916a0c1189dccf761add4af6062ddb34b5a26f60d3efadfea.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "pyg-2.4.0-roadmap",
+    "task_spec_sha256": "e88beba9d81ef2f89cade9e8c9d25b75822fd29f5148b8a49976d973bfcb75fa"
+  },
+  {
+    "instruction_sha256": "a7fbfb6ec7b6d3f94dc7e15e814bfa8b6fe48ca30378423c15dce6d545f1624d",
+    "notices": [
+      {
+        "file": "third_party/task_notices/89cfb6edc309735916a0c1189dccf761add4af6062ddb34b5a26f60d3efadfea.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "pyg-2.7.0-roadmap",
+    "task_spec_sha256": "23abea92ed5987ef87b6ff2687cd8bf035269269e6579590aee153e44b623f29"
+  },
+  {
+    "instruction_sha256": "27f72cf4aaa145b13e2f691f7376395f73e83c2ba0a4744cd855b90fdd24fb2d",
+    "notices": [
+      {
+        "file": "third_party/task_notices/2b18886c930206292980646fa5d0b80c076be55516a93fbcb1bc4fe1a849f76c.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "rat-0.24.0-roadmap",
+    "task_spec_sha256": "cbf6dc51114d9ec07d571f01a8c0dd7281a9dd80a710eee3d601af37dda7fdf9"
+  },
+  {
+    "instruction_sha256": "6e6a45915a1902af3419a963891a6fda681e3ec8fad0662066fcc9e62a41b13c",
+    "notices": [
+      {
+        "file": "third_party/task_notices/6cfda12c40ae6c1175a0d1798c56e4d7089d9c781a2dbe29a53076defde829d0.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "rat-0.27.0-roadmap",
+    "task_spec_sha256": "7b95e0cc939671d8c7a0767ba756688aad6fe38ddf84d4f24eaf84e8d83d7504"
+  },
+  {
+    "instruction_sha256": "454a7e8ba51be4827194ee89d9ae079aee11fe22a9d0e831b829ee1d161dcb24",
+    "notices": [
+      {
+        "file": "third_party/task_notices/462e093b4d577e98383834f3289740b53f5f59c3c97ca5358f3f236397885563.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "ruf-0.2.0-roadmap",
+    "task_spec_sha256": "92233197df382792a292f954f59889b7e6ce7665ff43be3b14feea082e3ec8b4"
+  },
+  {
+    "instruction_sha256": "9202767339f25ce63126c4e7cad66b6629975e758373609c8c44d8c9be364234",
+    "notices": [
+      {
+        "file": "third_party/task_notices/462e093b4d577e98383834f3289740b53f5f59c3c97ca5358f3f236397885563.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "ruf-0.3.0-roadmap",
+    "task_spec_sha256": "3c5977c62654ebfce6a621692105e84b55655ec0d36fed2c9ccee92d0d9e83af"
+  },
+  {
+    "instruction_sha256": "c7254c8d3d285cea323c5b4929981e75bfea331592dd7a48d8224f85b8f409dd",
+    "notices": [
+      {
+        "file": "third_party/task_notices/dbecf4555041b8bac48e1d161fdc4fc37774c4d5b9f94448c7d38b3072924de4.txt",
+        "upstream_name": "LICENSE.md"
+      },
+      {
+        "file": "third_party/task_notices/074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff.txt",
+        "upstream_name": "LICENSES/Apache-2.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/f892996eb4b6f2e54241432ed67b743772224e191ba3a0ae595eb4feca3df4c5.txt",
+        "upstream_name": "LICENSES/CC-BY-2.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744.txt",
+        "upstream_name": "LICENSES/CC-BY-4.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/4a9d465e981ae6bde7f117abbfb0e24f2cc1820e99a47efbe58593fa5c43fa29.txt",
+        "upstream_name": "LICENSES/CC-BY-ND-4.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/6e0809a0e41238e84434367205818cd8f48869ba2e6b973f3db43efac7a79735.txt",
+        "upstream_name": "LICENSES/CC-BY-SA-3.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/56694295348ed6037c4e7ecb0c7b813082bc8b8eba2e2f6a9f655057c90fc96c.txt",
+        "upstream_name": "LICENSES/CC-BY-SA-4.0.txt"
+      },
+      {
+        "file": "third_party/task_notices/40f05ccacf018e7311690cd03bba659a1329b3df9775d2aafd33715d52541fe0.txt",
+        "upstream_name": "LICENSES/CC-PDDC.txt"
+      },
+      {
+        "file": "third_party/task_notices/b6a8bf63ae2c95b0aa256ee774680d7bd18f21f457da75466f7610b3b16acc4e.txt",
+        "upstream_name": "LICENSES/GPL-3.0-only.txt"
+      },
+      {
+        "file": "third_party/task_notices/fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0.txt",
+        "upstream_name": "LICENSES/GPL-3.0-or-later.txt"
+      },
+      {
+        "file": "third_party/task_notices/f88d5294af5a772f9114eb385009e3478d62b21f3e5bbc34d159d328047c8867.txt",
+        "upstream_name": "LICENSES/LicenseRef-DejaVu-Font.txt"
+      },
+      {
+        "file": "third_party/task_notices/5167f5056e850419106ab6265efbdca7cba4d99c849d1445ca0bbf6a1e2315fe.txt",
+        "upstream_name": "LICENSES/LicenseRef-Slint-Royalty-free-2.0.md"
+      },
+      {
+        "file": "third_party/task_notices/b66540b6e949b35969c94cc2e2b56153df329990d07bb3ff8fbbc4376171ba2e.txt",
+        "upstream_name": "LICENSES/LicenseRef-Slint-Software-3.0.md"
+      },
+      {
+        "file": "third_party/task_notices/1e9f3f5b5d280a8ebbf6170a8eb530f991ddf7d483d9799717356613f99071fb.txt",
+        "upstream_name": "LICENSES/LicenseRef-qskinny.txt"
+      },
+      {
+        "file": "third_party/task_notices/b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0.txt",
+        "upstream_name": "LICENSES/MIT.txt"
+      },
+      {
+        "file": "third_party/task_notices/8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd.txt",
+        "upstream_name": "LICENSES/OFL-1.1-RFN.txt"
+      },
+      {
+        "file": "third_party/task_notices/8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd.txt",
+        "upstream_name": "LICENSES/OFL-1.1.txt"
+      },
+      {
+        "file": "third_party/task_notices/0bdebfeda07d45dada625ae1317c6f833186e798b171d0db640bcf32e92a8240.txt",
+        "upstream_name": "LICENSES/Unlicense.txt"
+      }
+    ],
+    "task_id": "slt-1.14.0-roadmap",
+    "task_spec_sha256": "4fcefcb8e8fa08dd8cf606de412d6c3665bea731d1aa66c2969379857deba7d2"
+  },
+  {
+    "instruction_sha256": "bec4ed2c4d3013e400eddff8b2f0876420e1c03e0900270dd885907cd5fe9c1e",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c07800e058b1b544eb9d47dd81687582fe6830c1ddc47f57521fc93628685915.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "spc-3.4.0-roadmap",
+    "task_spec_sha256": "915b0f4eb251fa828b6a1cb4c64f6297d6c4b0643157142a5be4815b68fb6a21"
+  },
+  {
+    "instruction_sha256": "2bf52b1995f0d3cb70693d45f7efd1b681c89ebed48e96d7f9d84d32cd1e3ffb",
+    "notices": [
+      {
+        "file": "third_party/task_notices/c07800e058b1b544eb9d47dd81687582fe6830c1ddc47f57521fc93628685915.txt",
+        "upstream_name": "LICENSE"
+      }
+    ],
+    "task_id": "spc-3.5.0-roadmap",
+    "task_spec_sha256": "d6f56ad2a4909d26d7aa6ff4a969cbc09376384da973154960593b4c1d3740ad"
+  },
+  {
+    "instruction_sha256": "369d007f380216380e5e25252ef73440e29d20c67035daf3f812857ddb5911c3",
+    "notices": [
+      {
+        "file": "third_party/task_notices/27ca39533e6d20e10133150f51060c1c28252b2c7242c57e1dd679c1503f16ee.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-3.0.0-roadmap",
+    "task_spec_sha256": "41484bba5f3129213138496faf44c55a10173985c420022257a68ca8fc905691"
+  },
+  {
+    "instruction_sha256": "90e5ac8d65c7d862e1875a746d440ef612331da19ba6650de896837786d86e77",
+    "notices": [
+      {
+        "file": "third_party/task_notices/b0b73a5122034deec343d9452350ca2a1b6f790c7e22fdbdc2df945028e6d246.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-3.2.0-roadmap",
+    "task_spec_sha256": "e9eab6af64425754e7aefd569a1aa39813468cb7c4f120a54ce0be4d4bd6e14b"
+  },
+  {
+    "instruction_sha256": "ab8ad7eece12874263f0030bed5b267c50dcb0d81996f160ab29030b9749cc3b",
+    "notices": [
+      {
+        "file": "third_party/task_notices/b0b73a5122034deec343d9452350ca2a1b6f790c7e22fdbdc2df945028e6d246.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-3.3.0-roadmap",
+    "task_spec_sha256": "90a89818f8ab55750c3ae6f38cfbaeb65692b3ba440b88e2f23a565b801ca482"
+  },
+  {
+    "instruction_sha256": "8e3a35d35dc11490cc906149b8a330ede0d533542b3bc6f720bf3b437fba61dd",
+    "notices": [
+      {
+        "file": "third_party/task_notices/8c7efc9fe0ee86f30fdbc8dd437d5a1f73b58ff8a6ff6ab566f6b830af44b21e.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-4.0.0-roadmap",
+    "task_spec_sha256": "2148770ce70662e1c698fffe8668eccf3305f00915e807c1f2deefb25fdaa212"
+  },
+  {
+    "instruction_sha256": "d014b93ac2645a0e226124db92269ec18d40e96ba9b6b1965d0774deeff58a57",
+    "notices": [
+      {
+        "file": "third_party/task_notices/877daafacf05b94f7292b670304d1e746ab8e393f47c0693b10531e3660c2912.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-5.0.0-roadmap",
+    "task_spec_sha256": "354636143b618c13f6b53a57bdad4877118022038177fcc9c99230baf635c8b8"
+  },
+  {
+    "instruction_sha256": "2d6d250a8fe0e6929d59d854123fca6ad4a5178fbd73d7cb1c9afdde3547e7fc",
+    "notices": [
+      {
+        "file": "third_party/task_notices/877daafacf05b94f7292b670304d1e746ab8e393f47c0693b10531e3660c2912.txt",
+        "upstream_name": "LICENSE.txt"
+      }
+    ],
+    "task_id": "tpl-5.1.0-roadmap",
+    "task_spec_sha256": "bd9e7f7c1f1e290932156a50519b9686a70cd2b403b1991cdf4d152520950e0f"
+  }
+]
