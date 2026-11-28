@@ -1,5 +1,7 @@
 # What Does a Repair Statistic Measure?
 
+What counts as a successful LLM code repair: producing an edit, applying it, or passing the repository’s tests? The analysis code and 2,400 recorded executions let you recompute how repair rates change with the definition of success.
+
 A claim-indexed audit of repository-level LLM repair by Jiangwei Xue, Zhida Qin and Yuda Bi.
 
 [Manuscript PDF](reproduction/paper/What_Does_a_Repair_Statistic_Measure.pdf) · [Offline reproduction instructions](reproduction/README.md) · [Release attachments](https://github.com/Pure-Bliss-734/paper-03-llm-repair-evidence-ladder/releases/tag/v2026.11.26)
