@@ -5,5 +5,3 @@ The [manuscript](reproduction/paper/What_Does_a_Repair_Statistic_Measure.pdf) is
 The authors license their analysis, replay, scoring and validation software under the [MIT License](reproduction/LICENSES/MIT.txt).
 
 Historical ledgers, prompts, model replies, provider metadata and benchmark-derived materials are governed separately. See the [third-party notices](reproduction/THIRD_PARTY_NOTICES.md). File-specific credits and notices apply to incorporated material. See the [reproduction package license scope](reproduction/LICENSE.md).
-
-Access to the complete recorded-response package is restricted to authorized repository users.

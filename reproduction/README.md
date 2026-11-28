@@ -1,7 +1,5 @@
 # What Does a Repair Statistic Measure?
 
-**Private research package.** Distribution of these recorded model messages and scoring inputs is limited to the authors and authorized collaborators of the [numbered GitHub repository](https://github.com/Pure-Bliss-734/paper-03-llm-repair-evidence-ladder). Public distribution has not been approved.
-
 Offline data and analysis for the [manuscript](https://doi.org/10.5281/zenodo.22668842) by Jiangwei Xue, Zhida Qin and Yuda Bi.
 
 | Manuscript surface | Evidence and calculation |

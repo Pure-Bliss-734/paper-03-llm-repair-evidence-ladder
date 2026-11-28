@@ -8,8 +8,6 @@ A claim-indexed audit of repository-level LLM repair by Jiangwei Xue, Zhida Qin 
 
 The study materials include the recorded model response texts, their execution and attempt mappings, the parser and scoring code, the experiment harness, and frozen reference results. The instructions describe how to replay scores and inspect historical discrepancies.
 
-Access to the complete recorded-response package is restricted to authorized users of this private repository.
-
 ## License
 
 The authors license their manuscript under **CC BY 4.0** and their code under **MIT**. See the [license scope](LICENSE.md) for research records and third-party materials.
